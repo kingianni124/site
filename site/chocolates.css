@@ -1,0 +1,17 @@
+.chocolate {
+	display: none;
+	text-align: center;
+}
+
+.chocolate-details {
+	display: none;
+}
+
+.chocolate-image {
+	max-width: 500px;
+	max-height: 500px;
+}
+
+#confirmation {
+	display: none;
+}
